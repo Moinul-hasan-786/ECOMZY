@@ -2,13 +2,14 @@ import React from "react";
 import { FaShoppingCart } from "react-icons/fa";
 import { useSelector } from "react-redux";
 import { NavLink } from "react-router-dom";
+import logo from "../assets/logo.png";
 const Navbar = () => {
-  const { cart } = useSelector((state) => state);
+  const cart = useSelector((state) => state.cart);
   return (
     <nav className = "bg-slate-900">
       <div className="flex justify-between items-center mx-auto max-w-6xl h-20 ">
         <NavLink to="/">
-          <img src="/logo.png" alt="logo.png" className="h-14" />
+          <img src={logo} alt="Ecomzy" className="h-14 object-contain" />
         </NavLink>
         <div className="flex items-center font-medium text-slate-100  space-x-6">
           <NavLink to="/">
